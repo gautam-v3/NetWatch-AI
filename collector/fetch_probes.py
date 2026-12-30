@@ -6,7 +6,8 @@ params = {
     "status": 1
 }
 response = requests.get(url, params=params, timeout=30)
-response.raise_for_status()
+x=response.raise_for_status()
+print(x)
 data = response.json()
 print("Requested URL:", response.url)
 print("Status:", response.status_code)
